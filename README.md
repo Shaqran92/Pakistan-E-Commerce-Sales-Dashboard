@@ -2,7 +2,7 @@
 
 A 4-page Power BI dashboard that analyses Pakistan e-commerce sales: revenue, products, orders, payments and customers. Built to answer the questions an online store manager asks every week.
 
-![Executive Dashboard](assets/executive_dashboard.png)
+![Executive Dashboard](assets/Executive Dashboard.png)
 
 ## Business questions it answers
 - How much are we selling, and how is the sales trend changing over time?
